@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AvelysClub – Premium Fragrance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="perfume.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-inner">
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#" class="logo">
+      <span class="logo-wordmark">A V E L Y S</span>
+      <span class="logo-tagline">Crafted to Be Remembered</span>
+    </a>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartToggle">🛒
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-img">
+    <img src="perfume3.jpeg" alt="Avelys Intense" />
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">AvelysClub 2025 Collection</span>
+    <h1>Discover Your<br><em>Signature Scent</em></h1>
+    <p>Premium fragrances crafted to elevate your personality and confidence.</p>
+    <a href="#products" class="btn-primary">Shop Now</a>
+  </div>
+</section>
+
+<!-- GALLERY STRIP -->
+<div class="gallery-strip">
+  <div class="gallery-item"><img src="perfume10.jpeg" alt="Avelys lifestyle" /></div>
+  <div class="gallery-item"><img src="perfume4.jpeg" alt="Avelys duo" /></div>
+  <div class="gallery-item"><img src="perfume8.jpeg" alt="Avelys Wishes" /></div>
+  <div class="gallery-item"><img src="perfume7.jpeg" alt="Avelys Wishes duo" /></div>
+</div>
+
+<!-- CATEGORY -->
+<section class="categories">
+  <div class="container">
+    <div class="category-tabs" id="categoryTabs">
+      <button class="cat-tab active" data-cat="all">All</button>
+      <button class="cat-tab" data-cat="men">Men</button>
+      <button class="cat-tab" data-cat="women">Women</button>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Collection</h2>
+      <p>AvelysClub Signature Series</p>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+</section>
+
+<!-- SCENT PROFILE MODAL -->
+<div class="scent-overlay" id="scentOverlay" onclick="closeScentModal()"></div>
+<div class="scent-modal" id="scentModal">
+  <button class="scent-close" onclick="closeScentModal()">✕</button>
+  <img src="" alt="" id="scentModalImg" class="scent-modal-img" />
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-img">
+      <img src="perfume9.jpeg" alt="About Avelys" />
+    </div>
+    <div class="about-text">
+      <span class="hero-eyebrow">Our Story</span>
+      <h2>About AvelysClub</h2>
+      <p>AvelysClub is a premium fragrance brand built on the belief that scent is the most personal expression of identity. Every bottle is a story — crafted with intention, worn with confidence.</p>
+      <p>From the warm amber depths of <strong>Intense</strong> to the delicate floral bloom of <strong>Wishes</strong>, each scent is a world unto itself.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE BANNER -->
+<section class="feature-banner">
+  <img src="perfume5.jpeg" alt="Avelys Intense close-up" class="feature-img" />
+  <div class="feature-overlay">
+    <h2>Avelys Intense</h2>
+    <p>Warm. Spicy. Unforgettable.</p>
+    <a href="#products" class="btn-primary">Explore</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>Get in Touch</h2>
+    <p class="contact-sub">We'd love to hear from you. Reach us directly:</p>
+    <div class="contact-links">
+      <a href="https://www.instagram.com/avelysclubb?igsh=MWVhY2Q5emxkMmVpNg==" target="_blank" class="contact-card">
+        <span class="contact-icon">📸</span>
+        <div>
+          <p class="contact-label">Instagram</p>
+          <p class="contact-value">@avelysclubb</p>
+        </div>
+      </a>
+      <a href="https://wa.me/60162974248" target="_blank" class="contact-card">
+        <span class="contact-icon">💬</span>
+        <div>
+          <p class="contact-label">WhatsApp</p>
+          <p class="contact-value">+60 16-297 4248</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<aside class="cart-sidebar" id="cartSidebar">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <div class="cart-footer" id="cartFooter">
+    <p>Total: <span id="cartTotal">RM 0.00</span></p>
+    <button class="checkout-btn">Checkout</button>
+  </div>
+</aside>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
